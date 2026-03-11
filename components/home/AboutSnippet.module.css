@@ -1,0 +1,131 @@
+.about {
+  padding: 80px 0 120px;
+  background: linear-gradient(180deg, #0d1117 0%, #0a0f23 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.about::before {
+  content: '';
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(107,31,58,0.12) 0%, transparent 65%);
+  top: -200px;
+  right: -100px;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+/* Image */
+.imageCol {
+  position: relative;
+}
+
+.imageWrap {
+  position: relative;
+  height: 550px;
+  border-radius: 24px;
+  overflow: hidden;
+}
+
+.imageOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 50%, rgba(10,15,35,0.7) 100%);
+}
+
+.experience {
+  position: absolute;
+  bottom: 28px;
+  left: 28px;
+  background: rgba(10, 15, 35, 0.85);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(200,132,30,0.35);
+  border-radius: 16px;
+  padding: 20px 28px;
+  z-index: 5;
+}
+
+.expNumber {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.5rem;
+  font-weight: 900;
+  background: linear-gradient(135deg, #c8841e, #d4a853);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1;
+}
+
+.expNumber span {
+  font-size: 2rem;
+}
+
+.expText {
+  font-size: 0.85rem;
+  color: rgba(240,230,211,0.7);
+  line-height: 1.4;
+  margin-top: 4px;
+}
+
+/* Text */
+.textCol {}
+
+.title {
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  font-weight: 700;
+  color: #f0e6d3;
+  line-height: 1.2;
+  margin-bottom: 8px;
+}
+
+.desc {
+  font-size: 0.97rem;
+  color: rgba(240,230,211,0.68);
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
+
+.highlights {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 28px 0 36px;
+}
+
+.highlight {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 10px;
+  font-size: 0.85rem;
+  color: rgba(240,230,211,0.75);
+  transition: all 0.25s ease;
+}
+
+.highlight:hover {
+  background: rgba(200,132,30,0.08);
+  border-color: rgba(200,132,30,0.25);
+  color: #f0e6d3;
+}
+
+.highlightIcon { font-size: 1.2rem; flex-shrink: 0; }
+
+@media (max-width: 900px) {
+  .container { grid-template-columns: 1fr; gap: 48px; }
+  .imageWrap { height: 380px; }
+}

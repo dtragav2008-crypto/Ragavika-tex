@@ -1,0 +1,227 @@
+.page {
+  background: #080c1a;
+  min-height: 100vh;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  min-height: 55vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(135deg, #080c1a 0%, #1a1040 60%, #2d0825 100%);
+  overflow: hidden;
+  padding-top: 80px;
+}
+
+.heroOrb1 {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(200,132,30,0.2) 0%, transparent 65%);
+  top: -100px;
+  right: -100px;
+  border-radius: 50%;
+  filter: blur(80px);
+}
+
+.heroOrb2 {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(107,31,58,0.25) 0%, transparent 65%);
+  bottom: -100px;
+  left: -50px;
+  border-radius: 50%;
+  filter: blur(80px);
+}
+
+.heroContent {
+  position: relative;
+  z-index: 5;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 80px 24px 60px;
+}
+
+.heroTitle {
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  font-weight: 800;
+  color: #f0e6d3;
+  margin: 16px 0 20px;
+}
+
+.heroSubtext {
+  font-size: 1.1rem;
+  color: rgba(240,230,211,0.7);
+  max-width: 560px;
+  line-height: 1.75;
+}
+
+/* Services Section */
+.servicesSection {
+  padding: 80px 0 100px;
+  background: linear-gradient(180deg, #080c1a 0%, #0a0f23 100%);
+}
+
+.container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+/* Service Card */
+.card {
+  position: relative;
+  background: linear-gradient(145deg, rgba(255,255,255,0.06) 0%, rgba(255,255,255,0.02) 100%);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 24px;
+  padding: 36px 32px;
+  overflow: hidden;
+  transition: all 0.35s ease;
+}
+
+.cardBg {
+  position: absolute;
+  inset: 0;
+  opacity: 0.7;
+  transition: opacity 0.3s;
+}
+
+.cardBorder {
+  position: absolute;
+  inset: 0;
+  border-radius: 24px;
+  border: 1px solid;
+  pointer-events: none;
+  transition: border-color 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 30px 70px rgba(0,0,0,0.5);
+}
+
+.card:hover .cardBg { opacity: 1; }
+
+.cardIconWrap {
+  width: 66px;
+  height: 66px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 22px;
+  position: relative;
+  z-index: 2;
+  transition: transform 0.3s ease;
+}
+
+.card:hover .cardIconWrap { transform: scale(1.1) rotate(-3deg); }
+
+.cardIcon { font-size: 2rem; }
+
+.cardTitle {
+  position: relative;
+  z-index: 2;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #f0e6d3;
+  margin-bottom: 12px;
+}
+
+.cardDesc {
+  position: relative;
+  z-index: 2;
+  font-size: 0.9rem;
+  color: rgba(240,230,211,0.65);
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.features {
+  position: relative;
+  z-index: 2;
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 28px;
+}
+
+.feature {
+  font-size: 0.83rem;
+  color: rgba(240,230,211,0.65);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.featureCheck { font-weight: 700; font-size: 0.9rem; }
+
+.requestBtn {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 24px;
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 50px;
+  color: #f0e6d3;
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.requestBtn:hover {
+  background: var(--accent, #c8841e);
+  border-color: var(--accent, #c8841e);
+  color: #fff;
+  box-shadow: 0 8px 25px rgba(200,132,30,0.3);
+}
+
+/* CTA Section */
+.ctaSection {
+  padding: 100px 0;
+  background: linear-gradient(180deg, #0a0f23 0%, #080c1a 100%);
+}
+
+.cta {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.ctaTitle {
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-weight: 700;
+  color: #f0e6d3;
+  margin-bottom: 16px;
+}
+
+.ctaDesc {
+  font-size: 1rem;
+  color: rgba(240,230,211,0.65);
+  line-height: 1.75;
+  margin-bottom: 36px;
+}
+
+.ctaBtns {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 900px) {
+  .grid { grid-template-columns: 1fr; }
+}
